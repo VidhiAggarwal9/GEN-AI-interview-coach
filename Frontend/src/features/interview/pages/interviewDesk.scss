@@ -1,0 +1,46 @@
+.interview-container{
+  padding:40px;
+  background:#f5f7fb;
+  min-height:100vh;
+}
+
+.interview-header{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.interview-header h1{
+  margin:0;
+  color:#333;
+}
+
+.interview-header p{
+  color:#777;
+}
+
+.report-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:20px;
+}
+
+.report-card{
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.report-card h3{
+  margin-bottom:10px;
+}
+
+.report-card ul{
+  padding-left:20px;
+}
+
+.score{
+  font-size:36px;
+  font-weight:bold;
+  color:#667eea;
+}
